@@ -1,7 +1,7 @@
 Type: Package
 Package: circumplex
 Title: Analysis and Visualization of Circular Data
-Version: 2.1.0
+Version: 2.1.1
 Authors@R: 
     c(person(given = "Jeffrey",
              family = "Girard",
@@ -40,9 +40,9 @@ VignetteBuilder: knitr
 Encoding: UTF-8
 LazyData: true
 Config/testthat/edition: 3
-Config/roxygen2/version: 8.1.1
+Config/roxygen2/version: 8.1.2
 NeedsCompilation: yes
-Packaged: 2026-10-30 19:50:01 UTC; jmgirard
+Packaged: 2026-12-04 20:33:51 UTC; jmgirard
 Author: Jeffrey Girard [aut, cre] (ORCID:
     <https://orcid.org/0000-0002-7359-3746>),
   Johannes Zimmermann [aut] (ORCID:
@@ -50,4 +50,4 @@ Author: Jeffrey Girard [aut, cre] (ORCID:
   Aidan Wright [aut] (ORCID: <https://orcid.org/0000-0002-2369-0601>)
 Maintainer: Jeffrey Girard <me@jmgirard.com>
 Repository: CRAN
-Date/Publication: 2026-10-30 23:20:02 UTC
+Date/Publication: 2026-12-05 15:40:02 UTC

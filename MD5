@@ -1,6 +1,6 @@
-4ed32c43e2967b1ffbbc00632738354d *DESCRIPTION
+485b684c7d0689efddfc297903b821b3 *DESCRIPTION
 bfa009d40de86aca61738eefba2033ef *NAMESPACE
-f0d050bd0ba2e0e72bcdae85760cae00 *NEWS.md
+c40db1270da0a483d20dd44d1b4d0c5d *NEWS.md
 508ad4b93a1587117c27ec836e58b761 *R/RcppExports.R
 22cb3f78405103a72e8b60f1dd81d48f *R/axes_certificate.R
 6a623828a3d5c40a28111ca748f8e334 *R/axes_corrected_se.R
@@ -9,7 +9,7 @@ c9320cc330d6c82b8e9bc8443638ca74 *R/axes_fiml.R
 9d542618cb745f10ec7af3d4e8f29746 *R/axes_reliability_oop.R
 3016567213b72cd432ee5509a69ada3c *R/axes_scaled_fit.R
 629dbc1f1207c9603b5c96c501419eb6 *R/circumplex-package.R
-2faf6ba028a7a0a7c1ae201a7653a12b *R/convenience_functions.R
+05f6af303d7f46dd9d6d7d9f7a5686df *R/convenience_functions.R
 4f9f3e56d99a7f635ad3ed7dcca7c16b *R/coord_circumplex.R
 28310daf1c6b32db583cdb2bf5011060 *R/cpm_fit.R
 69e66f221c28a46890746b8a2a40ac4d *R/cpm_oop.R
@@ -38,7 +38,7 @@ e39e54c30a98e8c2bbcb06ccfc23e2a9 *R/ssm_sem_syntax.R
 7d945bb29167e74b63d994272189dfdc *R/ssm_trajectory.R
 073779587aa640a97f7619996ce4f443 *R/ssm_trajectory_helper.R
 69145a751f9e65e002048894e1aeb7fe *R/tidying_functions.R
-4f834a97983b1ba4d3eb2f68d9e9bc57 *R/utils.R
+8250edb0480bdce1c0954c25c2887a68 *R/utils.R
 29cf7d47d34a2b0e7ae0e2046f2d132b *build/partial.rdb
 eb2f6b841d1c63df41c2e68de0485cfd *build/vignette.rds
 6964745ba160a6d189f6c676ad9962bf *data/aw2009.rda
@@ -96,7 +96,7 @@ a690cc38c47ba5fb80b2317950c8e9e3 *inst/doc/sem-latent-contrasts.Rmd
 dd4288b267c7f1691f1d2813fde64f90 *inst/doc/using-instruments.html
 8a91b00c7e6c19ae833a1c802315003a *man/PANO.Rd
 201fb01c86c785e912f8c6abfd884e5d *man/anchors.Rd
-eb237539a738714c6fe6456d95398cd5 *man/angle_unwrap.Rd
+ac31b5ab25af637047f810bf3cb23157 *man/angle_unwrap.Rd
 58f16334228e7d93f89953d3260e3c78 *man/aw2009.Rd
 8fea692cd8520dd6c0984b4a9001dad4 *man/axes_reliability.Rd
 0561f6efad66cb00217a0a0ae1a216c1 *man/cais.Rd
@@ -254,7 +254,7 @@ b8471db175b4af498cb400c1bf560ecd *tests/testthat/helper-ssm-legend.R
 8588cfca9378000f56b10515f3f24c99 *tests/testthat/helper-vignette-frame.R
 7b6f068f52efebef4fed4644b0d6b635 *tests/testthat/helper-vignette.R
 fe356ddc66824c60c7b69df26a9cdeaa *tests/testthat/test-RcppExports.R
-118f425e5fd7aea34394f6acb6392f15 *tests/testthat/test-angle_unwrap.R
+09840e8a767829e3fbee5f8a0f01dc6c *tests/testthat/test-angle_unwrap.R
 b931db1d9afe4fc878025458de505f69 *tests/testthat/test-axes-certificate-refusal.R
 cb2da270ed621a09c87f6dd7eed9b8e4 *tests/testthat/test-axes-certificate.R
 f093a842f245ad9006874e028c380d5b *tests/testthat/test-axes-conditioning-judge.R
@@ -327,7 +327,7 @@ d344fe52b81f891259a52983d70e0e4f *tests/testthat/test-ssm_trajectory_helper.R
 ea5b36d8beaee16faa25c008d20f9b8b *tests/testthat/test-ssm_trajectory_table.R
 f7c1da740a4ac5a29c75227c32da07c5 *tests/testthat/test-suff_stats.R
 4a66b402a577baeae5b88dbcc6dcd003 *tests/testthat/test-tidying_functions.R
-b0e26bd3647f2634a2674fa2b75f6fbb *tests/testthat/test-utils.R
+95aac234cbb34befca1a8dac1d9d4fd7 *tests/testthat/test-utils.R
 be282e29586f4a9e9566492dbe7f3ec9 *tests/testthat/test-vignette-echo-sweep.R
 dfc028a7d48d59afcc5808d42d5990f7 *tests/testthat/test-vignette-ellipse-lines.R
 7b19396fef457fc6bdf1613ffdbe9ecc *tests/testthat/test-vignette-frame.R
